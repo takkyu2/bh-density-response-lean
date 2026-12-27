@@ -1,0 +1,450 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Bogoliubov-Scale Density Response in the Three-Dimensional Bose–Hubbard Model",
+    "description": "We formally prove uniform low-frequency density-response lower bounds at every nonzero allowed momentum in the standard single-orbital soft-core Bose–Hubbard model H_phys = -t ∑_{⟨x,y⟩} (b_x† b_y + b_y† b_x) + (U/2) ∑_x n_x(n_x - 1) (t > 0) on every periodic simple cubic lattice Λ_ℓ = (ℤ/ℓℤ)³ of arbitrary integer side length ℓ = L + 3 ≥ 3 (volume V = ℓ³), working in the full canonical N-particle symmetric sector with no local occupation cutoff, no parity restriction on ℓ, and no particle–hole symmetry. In hopping units (g = U/t, T = k_B T_phys/t, ρ = N/V, ρ' = (N - 1)/V), for every nonzero reciprocal lattice index p ∈ Λ_ℓ \\ {0} (physical wave vector θ = 2πp/ℓ), let B_p = ∑_x exp(-i θ·x) n_x be the Fourier density mode, ε_p = ∑_{j=1}^3 2(1 - cos θ_j) > 0 the nearest-neighbor one-particle dispersion, h = ε_p + 10gρ the Bogoliubov-type energy scale, and Ω = 4√(ε_p h) the frequency cutoff. Writing E_i for the eigenvalues of H, w_i for the canonical weights (normalized Gibbs weights for T > 0 and the unique ground-state projector at T = 0), d_{ik} = E_k - E_i, and I_{ik} = |⟨i|B_p|k⟩|² + |⟨k|B_p|i⟩|² (counting both matrix-element orientations even when -p = p), define the windowed static density susceptibility χ_{≤ω}(p) = N⁻¹ ∑_{0 < d_{ik} ≤ ω} [(w_i - w_k)/d_{ik}] I_{ik} and positive-frequency structure factor S^+_{≤ω}(p) = N⁻¹ ∑_{0 < d_{ik} ≤ ω} w_i I_{ik}, strictly excluding equal-energy pairs and including the upper endpoint. Adapting the canonical condensation infrastructure of cubic-bose-hubbard-bec-lean (Zenodo 10.5281/zenodo.25576090), we prove throughout the uniform parameter wedge ℓ ≥ 3, 0 < ρ ≤ 2, 0 < g ≤ 2⁻²⁶, and 0 ≤ T ≤ 2⁻¹⁸ gρ (covering both T = 0 and fixed positive temperatures, including commensurate unit filling ρ = 1) that the pair contact obeys V · 2⟨W⟩ ≤ (1 + 8g)(N - 1)N, the condensate fraction obeys q ≥ 83/100, and for every nonzero momentum p ≠ 0 and arbitrary cutoff ω > 0, χ_{≤ω}(p) ≥ (33/50)² / [(33/100)ε_p + (3 + 4g)gρ'] - 2ε_p/ω² > 33/(25h) - 2ε_p/ω². At ω = Ω this yields χ_{≤Ω}(p) ≥ 239/(200h) ≥ 3/(10h) for all T ≥ 0 and S^+_{≤Ω}(p) ≥ 239T/(200h) ≥ 3T/(10h) for all T > 0, while already at the narrower cutoff ω ≥ √(2ε_p h) we obtain χ_{≤ω}(p) > 8/(25h) and (for T > 0) S^+_{≤ω}(p) > 8T/(25h). At zero temperature T = 0, every nonzero momentum admits a density-active excitation from the unique ground state with 0 < E_k - E_i ≤ √((50/33)ε_p h) and |⟨i|B_p|k⟩|² > 0. We also prove an all-coupling (g > 0, T ≥ 0, ω > 0) one-body variational window bound, exact lattice f-sum and fluctuation–dissipation inequalities, complete invariance of weighted transition sums under arbitrary complex unitary changes of eigenbasis (yielding single-orientation lower bounds 239/(400h) and 239T/(400h) in any complex eigenbasis), eventual shrinking-window lower bounds along arbitrary fixed-coupling, fixed-temperature, fixed-target-density sequences (N = ⌈rV⌉, ε(p_L) → 0) with vanishing ground-state excitation energy at fundamental wave vectors, and an explicit finite-box positive-temperature unit-filling bound at N = ℓ³ and T = g/2¹⁸. All seventeen comparison targets in BH.Response are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and are verified by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Bose–Einstein Condensation, Superfluid Stiffness, and Optical Drude Weight in the Three-Dimensional Bose–Hubbard Model",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "paper",
+      "relationship": "adapts",
+      "id": "https://doi.org/10.5281/zenodo.25576090",
+      "location": "Companion Lean 4 formalization cubic-bose-hubbard-bec-lean (Zenodo 10.5281/zenodo.25576090, 2026)",
+      "note": "Companion Apache-2.0 formalization establishing uniform canonical Bose–Einstein condensation (q ≥ 83/100), off-diagonal long-range order, superfluid stiffness, and optical Drude weight in the three-dimensional soft-core Bose–Hubbard model on ℓ ≥ 3, 0 < ρ ≤ 2, 0 < g ≤ 2⁻²⁶, 0 ≤ T ≤ 2⁻¹⁸ gρ. Adapted from that library are 17 identical BH/ modules through BH/Displacements.lean, BH/Equilibrium.lean (with BH.rotate relocated to BH/Model.lean), BH/Model.lean (extended with the BH.Response definitions), six equilibrium/orbit/rounding helper lemmas ported from upstream BH/Observables.lean into BH/Contact.lean, BH/Infrared.lean, and BH/Physical.lean, and scripts/Interface.lean. This repository adds 17 new density-response modules under BH/, Challenge.lean, Solution.lean, and scripts/two_body.py proving all seventeen public theorems in BH.Response from first principles: finite-cutoff spectral duality, the lattice density f-sum rule, antisymmetric one-particle transfer operators with direct interacting four-point contact bounds, sharpened Bogoliubov-scale susceptibility and positive-frequency structure-factor lower bounds at every nonzero momentum, complex eigenbasis invariance and single-channel bounds, zero-temperature density-active excitations, shrinking-window infrared sequences, and unit-filling thermal bounds."
+    },
+    {
+      "title": "Boson localization and the superfluid-insulator transition",
+      "authors": [
+        {
+          "name": "Matthew P. A. Fisher"
+        },
+        {
+          "name": "Peter B. Weichman"
+        },
+        {
+          "name": "G. Grinstein"
+        },
+        {
+          "name": "Daniel S. Fisher"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.40.546",
+      "location": "Physical Review B 40, 546–570 (1989)",
+      "note": "Foundational phase-diagram study of the Bose–Hubbard model. No theorem or expansion from this paper is assumed."
+    },
+    {
+      "title": "Strong-coupling expansions for the pure and disordered Bose-Hubbard model",
+      "authors": [
+        {
+          "name": "J. K. Freericks"
+        },
+        {
+          "name": "H. Monien"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.53.2691",
+      "location": "Physical Review B 53, 2691–2700 (1996)",
+      "note": "Background reference for the standard single-orbital soft-core Bose–Hubbard Hamiltonian. No result from this paper is assumed."
+    },
+    {
+      "title": "The Scattering of Neutrons by Systems of Heavy Nuclei",
+      "authors": [
+        {
+          "name": "G. Placzek"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.86.377",
+      "location": "Physical Review 86, 377–388 (1952)",
+      "note": "Background reference for the density f-sum rule relating the first frequency moment of the dynamic structure factor to kinetic energy. The lattice f-sum identity and upper bound are proved directly in Lean."
+    },
+    {
+      "title": "Atomic Theory of the Two-Fluid Model of Liquid Helium",
+      "authors": [
+        {
+          "name": "R. P. Feynman"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.94.262",
+      "location": "Physical Review 94, 262–277 (1954)",
+      "note": "Foundational variational upper bound on collective density excitations in interacting Bose fluids. No result from this paper is assumed."
+    },
+    {
+      "title": "Microscopic Theory of Superfluid Helium",
+      "authors": [
+        {
+          "name": "P. C. Hohenberg"
+        },
+        {
+          "name": "P. C. Martin"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/0003-4916(65)90280-0",
+      "location": "Annals of Physics 34, 291–359 (1965)",
+      "note": "Background reference for sum rules, response functions, and density-excitation structure in Bose superfluids. No result from this paper is assumed."
+    },
+    {
+      "title": "Long-Wavelength Excitations and the Goldstone Theorem in Many-Particle Systems with \"Broken Symmetries\"",
+      "authors": [
+        {
+          "name": "H. Wagner"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01325630",
+      "location": "Zeitschrift für Physik 195, 273–299 (1966)",
+      "note": "Background reference for Bogoliubov-type commutator inequalities linking symmetry breaking or condensation to low-energy collective excitations. All finite-volume spectral and commutator bounds here are proved directly in Lean."
+    },
+    {
+      "title": "Sum rules for density and particle excitations in Bose superfluids",
+      "authors": [
+        {
+          "name": "S. Stringari"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.46.2974",
+      "location": "Physical Review B 46, 2974–2984 (1992)",
+      "note": "Background reference for density-response sum rules and excitation bounds in Bose superfluids. No result from this paper is assumed."
+    },
+    {
+      "title": "Probing superfluids in optical lattices by momentum-resolved Bragg spectroscopy",
+      "authors": [
+        {
+          "name": "Philipp T. Ernst"
+        },
+        {
+          "name": "Sören Götze"
+        },
+        {
+          "name": "Jasper S. Krauser"
+        },
+        {
+          "name": "Karsten Pyka"
+        },
+        {
+          "name": "Dirk-Sören Lühmann"
+        },
+        {
+          "name": "Daniela Pfannkuche"
+        },
+        {
+          "name": "Klaus Sengstock"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1038/nphys1476",
+      "location": "Nature Physics 6, 56–61 (2010)",
+      "note": "Experimental background for momentum-resolved Bragg spectroscopy of the dynamic structure factor in three-dimensional optical-lattice Bose–Hubbard superfluids."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/cubic-bose-hubbard-bec-lean/tree/7a1e0cbc6633c42036516b65c4211b0ca1f0aad2",
+      "relationship": "adapts",
+      "note": "Upstream Apache-2.0 companion formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25576090) of uniform canonical BEC, ODLRO, superfluid stiffness, and optical Drude weight in the 3D soft-core Bose–Hubbard model. All 17 BH/ modules through BH/Displacements.lean match the published upstream repository byte-for-byte; BH/Equilibrium.lean relocates BH.rotate to BH/Model.lean; BH/Model.lean appends the BH.Response definitions; six helper lemmas from upstream BH/Observables.lean are re-proved in BH/Contact.lean, BH/Infrared.lean, and BH/Physical.lean; and scripts/Interface.lean is adapted to the 17 targets and 43 model declarations of this repository. All 17 density-response BH/ modules, Challenge.lean, Solution.lean, and scripts/two_body.py are new."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the density-response Lean proofs, verification scripts, and exact two-body integer check.",
+        "prompting_notes": "The author supplied the microscopic canonical 3D soft-core Bose–Hubbard model, the all-nonzero-momentum Bogoliubov-window density susceptibility and positive-frequency structure-factor targets, and the verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All seventeen public theorems listed in comparator.json (in Solution.lean) and their complete 37-module proof import closure (Solution.lean and 36 BH/ modules) are proved, with no proof module importing Challenge.lean. Challenge.lean contains one intentional sorry placeholder at each of the seventeen independent theorem slots; these seventeen slots are excluded from the proof sorry counts and independently replayed in a fresh namespace Independent via scripts/restate.py.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "BH.Response.full_sector",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.physical_model",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.canonical_state",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.density_mode",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.sum_rule",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.basis_independence",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.general_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.contact_and_order",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.density_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.positive_frequency",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.sharpened",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.single_channel",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.arbitrary_window",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.ground_excitation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.infrared_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.fundamental",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "BH.Response.unit_filling",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "The natural parameter L in Lean encodes the physical cubic side length ℓ = L + 3 ≥ 3 (volume V = (L + 3)³ ≥ 27), and the canonical Hamiltonian H L N g uses hopping units t = 1 with g = U/t and omits the constant chemical-potential term -μN; BH.Response.physical_model explicitly verifies t • H L N (U/t) = -t ∑_{⟨x,y⟩} (b_x† b_y + b_y† b_x) + (U/2) ∑_x n_x(n_x - 1) for every t > 0 and U ∈ ℝ and verifies that ℓ ≥ 3 prevents double-counting undirected nearest-neighbor bonds. The canonical Boltzmann weight factor E T i and normalized distribution prob E T i are totalized over all T ∈ ℝ (evaluating to the ground-state indicator at T = 0 and exp(-E_i/T)/Z for T ≠ 0); BH.Response.canonical_state proves uniqueness of the ground state of H L N g (so state L N g 0 is the pure ground-state projector) and exact agreement with exp(-T⁻¹ H)/Tr(exp(-T⁻¹ H)) for all T > 0, while all response bounds restrict explicitly to T ≥ 0 (and T > 0 for the positive-frequency structure factor). Real division in rho, q, susceptibility, structureFactor, channel, and partners uses Lean's totalized division (x / 0 = 0), so at N = 0 the per-particle observables evaluate to 0 and partners L 0 = -1/V; every response and contact bound explicitly assumes 0 < N (ensuring N ≥ 1, ρ > 0, and 0 ≤ (N - 1)/V ≤ ρ), and BH.Response.general_response and BH.Response.arbitrary_window explicitly assume 0 < ω (while the fluctuation inequality in BH.Response.sum_rule holds trivially as 0 ≤ 0 for N = 0 or ω ≤ 0). The Fourier density mode B_p uses the conjugate additive character exp(-2πi p·x/ℓ) in the real orthonormal eigenbasis modes L N g; intensity counts both matrix-element orientations |⟨i|B_p|k⟩|² + |⟨k|B_p|i⟩|² = 2|⟨i|B_p|k⟩|² even at self-inverse momenta -p = p (where amplitude is real and intensity = 2(Re B_{ik})²), and equal-energy pairs (E_k = E_i) are strictly excluded while the upper cutoff E_k - E_i ≤ ω is included. BH.Response.basis_independence and BH.Response.single_channel hold for any complex unitary diagonalization U of H with eigenvalues E in arbitrary order (and any real-valued spectral weight f, including discontinuous cutoffs), proving that single-orientation sums equal exactly half the two-orientation sums without assuming entrywise symmetry C_{ik} = C_{ki}. BH/Model.lean retains unused optical and stiffness definitions from the upstream cubic-bose-hubbard-bec-lean modules imported by BH/Equilibrium.lean, whereas Challenge.lean contains only the 43 model declarations needed by the seventeen density-response targets (all verified body-for-body identical by scripts/Interface.lean). In BH.Response.infrared_response and BH.Response.fundamental, coupling g ∈ (0, 2⁻²⁶], target density r ∈ (0, 2], and temperature T ∈ [0, gr/2¹⁸] are fixed before sending L → ∞ through all integer side lengths, with upward rounding N_L = ⌈rV⌉ keeping r ≤ ρ_L ≤ 2 (so the upper temperature endpoint remains admissible for every L); the theorems assert eventual strict lower bounds and do not assume convergence or uniqueness of thermodynamic limits of χ_{≤Ω} or S^+_{≤Ω}. No claim is made regarding isolated quasiparticle poles, lower bounds on excitation energies, uniqueness or value of the sound velocity, persistence of a nonzero-frequency peak, or exchange of thermodynamic, zero-temperature, weak-coupling, and zero-frequency limits. The exact two-body integer check in scripts/two_body.py is an independent convention check lying outside comparator.json."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified on a Linux x86-64 host via scripts/verify.sh (a single clean four-worker build of Challenge plus Solution and its 36 imported BH/ modules—38 buildable modules total—with full local declaration, axiom, restatement, interface, and exact two-body integer audits), scripts/compare.sh (Lake Comparator inside bubblewrap with both Lean's default kernel and con-ron --jobs=2 --verified), and PalomarSubmission static preflight. Subsequent standalone packaging edited only five single-line comments (BH/KineticControl.lean, BH/Contact.lean, BH/Infrared.lean, BH/Physical.lean, and scripts/Interface.lean), leaving 100% of executable Lean code across all 40 .lean files byte-for-byte identical to the VM-verified build (with Challenge.lean and Solution.lean completely untouched), and replaced the Japanese documentation with the English release suite. These checks constitute a local self-assessment rather than independent peer review. See docs/Verification.md for complete records."
+  },
+  "alignment": {
+    "targets": [
+      "BH.Response.full_sector",
+      "BH.Response.physical_model",
+      "BH.Response.canonical_state",
+      "BH.Response.density_mode",
+      "BH.Response.sum_rule",
+      "BH.Response.basis_independence",
+      "BH.Response.general_response",
+      "BH.Response.contact_and_order",
+      "BH.Response.density_response",
+      "BH.Response.positive_frequency",
+      "BH.Response.sharpened",
+      "BH.Response.single_channel",
+      "BH.Response.arbitrary_window",
+      "BH.Response.ground_excitation",
+      "BH.Response.infrared_response",
+      "BH.Response.fundamental",
+      "BH.Response.unit_filling"
+    ]
+  }
+}

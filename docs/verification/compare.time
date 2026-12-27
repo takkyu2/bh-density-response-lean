@@ -1,0 +1,28 @@
+	Command being timed: "./scripts/compare.sh"
+	User time (seconds): 18.51
+	System time (seconds): 0.50
+	Percent of CPU this job got: 13%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:26.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1086280
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 14324
+	Voluntary context switches: 183408
+	Involuntary context switches: 105
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1467040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Elapsed by monotonic clock (seconds): 146.25
+Samples of visible descendants at about 0.5 s intervals: 293
+Maximum sampled sum of RSS (KiB, includes shared pages per process): 7860156
+Largest sampled count of lean processes: 0
+Largest sampled count of con-ron processes: 1

@@ -1,0 +1,4 @@
+side=3 N=2 momenta=26 self_inverse=0 norm_sq=101323
+mixed, density kinetic, transfer kinetic, transfer contact: 94070f4f47530ea08736a58d60ebffbdce35c75b82dac7a686be1ba6b06540c9
+side=4 N=2 momenta=63 self_inverse=7 norm_sq=573905
+mixed, density kinetic, transfer kinetic, transfer contact: 978e9556c4c0241192b222acb6099b669af115e6b08530ed16ef27e52c083c25

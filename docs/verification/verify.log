@@ -1,0 +1,15 @@
+40 Lean modules, maximum 4143 physical lines.
+37 modules in the solution closure, 17 public targets.
+Checkout: 2076961 bytes excluding .git and .lake (including current documentation).
+Model and solution proof holes: 0. Independent statement slots: 17
+Source manifest SHA-256 d23bb7423717482aaef1ac920e4a0e9d3376a40d2342bcc2bee2e836db3a9610
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Run directory .lake/verify-z4ltfnxy
+Preserved the previous project build. Rebuilding local modules.
+Build passed. Launching 4 checks once with JOBS=4.
+cmp OK axioms.txt
+cmp OK restated.txt
+cmp OK interface.txt
+cmp OK two_body.txt
+Single verification pass complete.

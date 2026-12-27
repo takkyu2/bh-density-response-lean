@@ -1,0 +1,36 @@
+Submission config SHA-256 b378c7ad9cb3537673afcbc596cb33100f5467a68341c25e369cc6cc04d46ce8
+Theorem count 17
+con-ron SHA-256 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Temporary addition {"con-ron": ["/opt/palomar/bin/con-ron", "--jobs=2", "--verified"]}
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Replayed Challenge
+warning: Challenge.lean:143:8: declaration uses `sorry`
+warning: Challenge.lean:153:8: declaration uses `sorry`
+warning: Challenge.lean:162:8: declaration uses `sorry`
+warning: Challenge.lean:171:8: declaration uses `sorry`
+warning: Challenge.lean:179:8: declaration uses `sorry`
+warning: Challenge.lean:187:8: declaration uses `sorry`
+warning: Challenge.lean:196:8: declaration uses `sorry`
+warning: Challenge.lean:202:8: declaration uses `sorry`
+warning: Challenge.lean:207:8: declaration uses `sorry`
+warning: Challenge.lean:211:8: declaration uses `sorry`
+warning: Challenge.lean:215:8: declaration uses `sorry`
+warning: Challenge.lean:220:8: declaration uses `sorry`
+warning: Challenge.lean:229:8: declaration uses `sorry`
+warning: Challenge.lean:238:8: declaration uses `sorry`
+warning: Challenge.lean:245:8: declaration uses `sorry`
+warning: Challenge.lean:256:8: declaration uses `sorry`
+warning: Challenge.lean:266:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, BH.Response.full_sector, BH.Response.physical_model, BH.Response.canonical_state, BH.Response.density_mode, BH.Response.sum_rule, BH.Response.basis_independence, BH.Response.general_response, BH.Response.contact_and_order, BH.Response.density_response, BH.Response.positive_frequency, BH.Response.sharpened, BH.Response.single_channel, BH.Response.arbitrary_window, BH.Response.ground_excitation, BH.Response.infrared_response, BH.Response.fundamental, BH.Response.unit_filling, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (18324 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, BH.Response.full_sector, BH.Response.physical_model, BH.Response.canonical_state, BH.Response.density_mode, BH.Response.sum_rule, BH.Response.basis_independence, BH.Response.general_response, BH.Response.contact_and_order, BH.Response.density_response, BH.Response.positive_frequency, BH.Response.sharpened, BH.Response.single_channel, BH.Response.arbitrary_window, BH.Response.ground_excitation, BH.Response.infrared_response, BH.Response.fundamental, BH.Response.unit_filling, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 62312 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

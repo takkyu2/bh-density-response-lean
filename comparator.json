@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BH.Response.full_sector",
+    "BH.Response.physical_model",
+    "BH.Response.canonical_state",
+    "BH.Response.density_mode",
+    "BH.Response.sum_rule",
+    "BH.Response.basis_independence",
+    "BH.Response.general_response",
+    "BH.Response.contact_and_order",
+    "BH.Response.density_response",
+    "BH.Response.positive_frequency",
+    "BH.Response.sharpened",
+    "BH.Response.single_channel",
+    "BH.Response.arbitrary_window",
+    "BH.Response.ground_excitation",
+    "BH.Response.infrared_response",
+    "BH.Response.fundamental",
+    "BH.Response.unit_filling"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

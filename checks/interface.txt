@@ -1,0 +1,7 @@
+Checked module inventory for all 37 solution modules.
+Solution checked all 8035 kernel declarations, including 6358 theorems and 1504 definitions.
+Exact theorem types agree for all 17 statement slots.
+Challenge model checked all 49 kernel declarations, including 7 theorems and 42 definitions.
+All 43 named model declarations agree.
+Local interface diagnostic only. No export or kernel replay.
+comparator.json declarations and dependencies match for 17 targets
